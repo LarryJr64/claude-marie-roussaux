@@ -11,19 +11,19 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 fill=%22%231f3326%22/%3E%3Ctext x=%2232%22 y=%2243%22 font-family=%22Arial,sans-serif%22 font-size=%2228%22 font-weight=%22800%22 fill=%22%23f4f4ef%22 text-anchor=%22middle%22%3ECM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Homemade+Apple&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <!-- thumb-index tabs, like the cut edge of a book -->
 <nav class="tabs" aria-label="Chapitres">
-  <a class="tab t-apps" href="#my-coach-app" data-ch="apps"><img class="tab-mini" src="img/flora/rose-s.webp" alt=""><span class="tab-t">Apps</span></a>
-  <a class="tab t-ai" href="#bluesquare" data-ch="ai"><img class="tab-mini" src="img/flora/fuchsia-s.webp" alt=""><span class="tab-t" data-en="AI and data">IA et données</span></a>
-  <a class="tab t-web" href="#amb" data-ch="web"><img class="tab-mini" src="img/flora/lily-s.webp" alt=""><span class="tab-t" data-en="Websites">Sites</span></a>
-  <a class="tab t-more" href="#et-aussi" data-ch="more"><img class="tab-mini" src="img/flora/iris-orange-s.webp" alt=""><span class="tab-t" data-en="More">Et aussi</span></a>
-  <a class="tab t-cv" href="#parcours" data-ch="cv"><img class="tab-mini" src="img/flora/iris-s.webp" alt=""><span class="tab-t" data-en="Background">Parcours</span></a>
-  <a class="tab t-contact" href="#contact" data-ch="contact"><img class="tab-mini" src="img/flora/anemone-s.webp" alt=""><span class="tab-t">Contact</span></a>
+  <a class="tab t-apps" href="#my-coach-app" data-ch="apps"><span>Apps</span></a>
+  <a class="tab t-ai" href="#bluesquare" data-ch="ai"><span data-en="AI and data">IA et données</span></a>
+  <a class="tab t-web" href="#amb" data-ch="web"><span data-en="Websites">Sites</span></a>
+  <a class="tab t-more" href="#et-aussi" data-ch="more"><span data-en="More">Et aussi</span></a>
+  <a class="tab t-cv" href="#parcours" data-ch="cv"><span data-en="Profile">Parcours</span></a>
+  <a class="tab t-contact" href="#contact" data-ch="contact"><span>Contact</span></a>
 </nav>
 <button class="lang" type="button" aria-label="Switch to English"><span class="lang-on">FR</span><span class="lang-off">EN</span></button>
 
@@ -35,6 +35,7 @@
       <img class="bug bug-bumble" src="img/fauna/bumblebee.webp" alt="" width="560" height="413">
       <h1 id="h1" class="cover-name"><span class="nw">Claude-Marie</span> Roussaux</h1>
       <p class="cover-lead" data-en="I design and ship apps, AI agents and websites, in weeks rather than months.">Je conçois et je livre des apps, des agents IA et des sites, en quelques semaines.</p>
+      <p class="cover-proof" data-en="An AI agent used by over 300 people in 50 countries.">Un agent IA utilisé par plus de 300 personnes dans 50 pays.</p>
       <div class="cover-actions">
         <a class="btn" href="#my-coach-app" data-en="Open the herbarium">Ouvrir l'herbier</a>
         <a class="link" href="#contact" data-en="Write to me">M'écrire</a>
@@ -49,7 +50,16 @@
       </ul>
     </div>
     <figure class="page page-plate">
-      <img class="plate-big" src="img/flora/anemone.webp" alt="Anémones, planche de Pierre-Joseph Redouté, 1827" width="785" height="1000">
+      <div class="plate-stage">
+        <img class="cover-phone" src="img/app-summit.webp" alt="" width="540" height="1169">
+        <img class="plate-big" src="img/flora/anemone.webp" alt="Anémones, planche de Pierre-Joseph Redouté, 1827" width="785" height="1000">
+      </div>
+      <dl class="label card">
+        <div><dt data-en="Role">Rôle</dt><dd data-en="Freelance software engineer">Ingénieur freelance</dd></div>
+        <div><dt data-en="Builds">Fait</dt><dd data-en="AI agents, mobile apps, websites">Agents IA, apps mobiles, sites</dd></div>
+        <div><dt data-en="Stack">Stack</dt><dd>Python, React Native, PostgreSQL</dd></div>
+        <div><dt data-en="Works">Travaille</dt><dd data-en="Remote, European hours">En remote, horaires européens</dd></div>
+      </dl>
       <figcaption class="latin">Anemone coronaria, peinte par P.-J. Redouté en 1827</figcaption>
     </figure>
   </section>
@@ -69,7 +79,6 @@
         <button type="button" class="coach" data-c="maya" aria-pressed="false">Maya Pilates</button>
         <button type="button" class="coach" data-c="theo" aria-pressed="false">Théo Run</button>
       </div>
-      <img class="bug bug-swallow" src="img/fauna/swallowtail.webp" alt="" width="1000" height="784">
       <p class="specimen-cap" data-en="Seven designs from the same base. Pick a coach.">Sept designs sur la même base. Choisis un coach.</p>
     </div>
     <div class="page page-text">
@@ -79,9 +88,9 @@
       <dl class="label">
         <div><dt data-en="Role">Rôle</dt><dd data-en="Design and development, with two partners on sales and marketing">Conception et développement, avec deux associés à la vente et au marketing</dd></div>
         <div><dt data-en="Status">État</dt><dd data-en="Two apps delivered to real coaches, on the stores in January 2027">Deux apps livrées à de vrais coachs, sur les stores en janvier 2027</dd></div>
-        <div><dt data-en="Tools">Outils</dt><dd>Expo, React Native, Python, PostgreSQL, GitHub Actions</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd class="chips"><span class="chip">Expo</span><span class="chip">React Native</span><span class="chip">Python</span><span class="chip">PostgreSQL</span><span class="chip">GitHub Actions</span></dd></div>
       </dl>
-      <img class="flower" src="img/flora/rose-s.webp" alt="">
+      <img class="flower over" src="img/flora/rose-s.webp" alt="">
       <a class="next" href="#bluesquare" data-en="Next page: Bluesquare">Page suivante : Bluesquare</a>
     </div>
   </section>
@@ -94,7 +103,7 @@
       <p class="body" data-en="The agent reads Excel and PDF files and produces the tables countries use to prepare their health funding requests. I evolved its graph, its tool calling and its models in production, and built its whole analytics stack from scratch: usage dashboards, a feedback console, per-country analyses reconciled across sources. Alongside: a text-to-SQL agent prototype and the data pipelines behind national health campaigns.">L'agent lit des fichiers Excel et PDF et produit les tableaux qui servent aux pays à préparer leurs demandes de financement en santé. J'ai fait évoluer son graphe, ses appels d'outils et ses modèles en production, et construit de zéro tout son suivi : tableaux de bord d'usage, console de retours, analyses par pays réconciliées entre plusieurs sources. À côté : un prototype d'agent text-to-SQL et les pipelines de données des campagnes nationales de santé.</p>
       <dl class="label">
         <div><dt data-en="Role">Rôle</dt><dd data-en="Data and AI engineer, freelance, 2025–2026">Data et AI engineer, freelance, 2025–2026</dd></div>
-        <div><dt data-en="Tools">Outils</dt><dd>LangChain, AWS, LangSmith, PostHog, Python, PostgreSQL, OpenHexa, GCP</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd class="chips"><span class="chip">LangChain</span><span class="chip">AWS</span><span class="chip">LangSmith</span><span class="chip">PostHog</span><span class="chip">Python</span><span class="chip">PostgreSQL</span><span class="chip">OpenHexa</span><span class="chip">GCP</span></dd></div>
       </dl>
       <img class="flower" src="img/flora/fuchsia-s.webp" alt="">
       <a class="next" href="#dixit" data-en="Next page: Dixit">Page suivante : Dixit</a>
@@ -114,7 +123,6 @@
         </div>
         <p class="frag-foot"><b>300+</b> <span data-en="users in">utilisateurs dans</span> <b>50</b> <span data-en="countries">pays</span></p>
       </figure>
-      <img class="bug bug-bee" src="img/fauna/bee.webp" alt="" width="444" height="334">
       <p class="specimen-cap" data-en="The tracking stack I built around the agent.">La chaîne de suivi construite autour de l'agent.</p>
     </div>
   </section>
@@ -123,14 +131,13 @@
     <div class="page page-specimen">
       <svg class="graph" viewBox="0 0 520 420" role="img" aria-label="Graphe de connaissances : élus, partis, textes, amendements et votes reliés">
         <g class="edges"><path d="M260 210 L120 110 M260 210 L410 100 M260 210 L130 330 M260 210 L400 320 M120 110 L410 100 M130 330 L400 320 M120 110 L130 330 M410 100 L470 220 M400 320 L470 220"/></g>
-        <circle class="hub" cx="260" cy="210" r="52"/><text class="hub-t" x="260" y="216">Texte</text>
-        <circle cx="120" cy="110" r="38"/><text x="120" y="116">Élu</text>
-        <circle cx="410" cy="100" r="38"/><text x="410" y="106">Parti</text>
-        <circle cx="130" cy="330" r="38"/><text x="130" y="336">Vote</text>
-        <circle cx="400" cy="320" r="46"/><text x="400" y="326">Amendement</text>
-        <circle cx="470" cy="220" r="30"/><text x="470" y="226">Lobby</text>
+        <circle class="hub" cx="260" cy="210" r="56"/><circle class="mark" cx="296" cy="174" r="5"/><text class="hub-t" x="260" y="215">Texte</text>
+        <circle cx="120" cy="110" r="42"/><text x="120" y="115">Élu</text>
+        <circle cx="410" cy="100" r="42"/><text x="410" y="105">Parti</text>
+        <circle cx="130" cy="330" r="42"/><text x="130" y="335">Vote</text>
+        <circle class="alt" cx="400" cy="320" r="54"/><text x="400" y="325">Amendement</text>
+        <circle class="alt" cx="470" cy="220" r="36"/><text x="470" y="225">Lobby</text>
       </svg>
-      <img class="bug bug-scarab" src="img/fauna/scarab.webp" alt="" width="107" height="83">
       <p class="specimen-cap" data-en="People, texts and votes as one graph the AI can query.">Élus, textes et votes réunis dans un graphe que l'IA interroge.</p>
     </div>
     <div class="page page-text">
@@ -139,9 +146,8 @@
       <p class="body" data-en="In Brussels I collected the data of the European institutions, in every format (JSON, XML, audio, video, text), and brought generative AI into the product: summaries, extraction from legislative texts, lobbying detection. Then a RAG on pgvector, moved to a Neo4j graph where an LLM turns plain questions into graph queries. The company went from no AI at all to an AI-driven product.">À Bruxelles, j'ai collecté les données des institutions européennes dans tous les formats (JSON, XML, audio, vidéo, texte) et intégré l'IA générative au produit : résumés, extraction dans les textes législatifs, détection de lobbying. Puis un RAG sur pgvector, migré vers un graphe Neo4j où un LLM traduit les questions en requêtes. L'entreprise est passée de zéro IA à un produit piloté par l'IA.</p>
       <dl class="label">
         <div><dt data-en="Role">Rôle</dt><dd data-en="Data engineer, VIE contract, 2024–2025">Data engineer, contrat VIE, 2024–2025</dd></div>
-        <div><dt data-en="Tools">Outils</dt><dd>Python, Neo4j, pgvector, PostgreSQL, Django Ninja, Docker, GCP</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd class="chips"><span class="chip">Python</span><span class="chip">Neo4j</span><span class="chip">pgvector</span><span class="chip">PostgreSQL</span><span class="chip">Django Ninja</span><span class="chip">Docker</span><span class="chip">GCP</span></dd></div>
       </dl>
-      <img class="flower" src="img/flora/iris-s.webp" alt="">
       <a class="next" href="#amb" data-en="Next page: AMB Académie">Page suivante : AMB Académie</a>
     </div>
   </section>
@@ -149,39 +155,36 @@
   <!-- WEBSITES -->
   <section class="spread flip" id="amb" data-ch="web" aria-labelledby="amb-h">
     <div class="page page-text">
-      <img class="trace" src="img/trace-fern.webp" alt="">
       <h2 id="amb-h" class="title">AMB Académie</h2>
       <p class="lead" data-en="A sales page for an online training school, live on academieamb.com.">La page de vente d'une formation en ligne, en ligne sur academieamb.com.</p>
       <p class="body" data-en="A video sales letter, five filmed testimonials, then booking a call, unlocked only once the video has really been watched: no skipping, no fast-forward. The visitor arrives at the call already convinced.">Une vidéo de présentation, cinq témoignages filmés, puis la prise de rendez-vous, débloquée seulement une fois la vidéo vraiment regardée : pas de saut, pas d'accéléré. Le visiteur arrive à l'appel déjà convaincu.</p>
       <dl class="label">
         <div><dt data-en="Role">Rôle</dt><dd data-en="Design, development, going live">Design, développement, mise en ligne</dd></div>
-        <div><dt data-en="Tools">Outils</dt><dd>HTML, CSS, JavaScript, Calendly, Meta Pixel</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Calendly</span><span class="chip">Meta Pixel</span></dd></div>
       </dl>
       <a class="link" href="https://academieamb.com" target="_blank" rel="noopener" data-en="Visit the site">Voir le site</a>
       <img class="flower" src="img/flora/lily-s.webp" alt="">
       <a class="next" href="#site-mca" data-en="Next page: My Coach App site">Page suivante : site My Coach App</a>
     </div>
     <div class="page page-specimen">
-      <figure class="mount photo"><img src="img/amb.webp" alt="Page d'accueil d'AMB Académie" width="1800" height="1125"><i class="pc tl"></i><i class="pc tr"></i><i class="pc bl"></i><i class="pc br"></i></figure>
+      <figure class="mount photo"><img src="img/amb.webp" alt="Page d'accueil d'AMB Académie" width="1800" height="1125"></figure>
       <p class="specimen-cap" data-en="Home of the sales page.">L'accueil de la page de vente.</p>
     </div>
   </section>
 
   <section class="spread" id="site-mca" data-ch="web" aria-labelledby="smca-h">
     <div class="page page-specimen">
-      <figure class="mount photo"><img src="img/coachcycle.webp" alt="Site de l'agence : votre app à votre nom" width="1440" height="900"><i class="pc tl"></i><i class="pc tr"></i><i class="pc bl"></i><i class="pc br"></i></figure>
+      <figure class="mount photo"><img src="img/coachcycle.webp" alt="Site de l'agence : votre app à votre nom" width="1440" height="900"></figure>
       <p class="specimen-cap" data-en="The agency site, first version.">Le site de l'agence, première version.</p>
     </div>
     <div class="page page-text">
-      <img class="trace" src="img/trace-fern.webp" alt="">
       <h2 id="smca-h" class="title" data-en="My Coach App site">Le site My Coach App</h2>
       <p class="lead" data-en="The site where a coach builds their app during the first call.">Le site où le coach compose son app pendant le premier appel.</p>
       <p class="body" data-en="The coach picks a style, colours, a typeface and the blocks they want; the phone on screen changes as they go. Behind it, a cockpit for the team: appointments, pipeline, requests and costs in one place.">Le coach choisit un style, ses couleurs, sa police et les briques qu'il veut ; le téléphone à l'écran change au fur et à mesure. Derrière, un cockpit pour l'équipe : rendez-vous, prospects, demandes et coûts au même endroit.</p>
       <dl class="label">
         <div><dt data-en="Role">Rôle</dt><dd data-en="Design and development of the site and the cockpit">Design et développement du site et du cockpit</dd></div>
-        <div><dt data-en="Tools">Outils</dt><dd>HTML, CSS, JavaScript</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></dd></div>
       </dl>
-      <img class="flower" src="img/flora/iris-orange-s.webp" alt="">
       <a class="next" href="#boutique" data-en="Next page: an online shop">Page suivante : une boutique en ligne</a>
     </div>
   </section>
@@ -193,14 +196,12 @@
       <p class="body" data-en="Same name, same prices, a cleaner shop: one-page checkout, a mini cart, cross-selling. Underneath, a backend of my own with the full admin (orders, invoices, suppliers, customers). 11,000 customers moved over, and 1,790 automated checks run before every release.">Même nom, mêmes prix, une boutique plus nette : paiement en une page, mini-panier, ventes croisées. Dessous, un backend à moi avec toute l'administration (commandes, factures, fournisseurs, clients). 11 000 clients repris, et 1 790 contrôles automatiques avant chaque mise en ligne.</p>
       <dl class="label">
         <div><dt data-en="Role">Rôle</dt><dd data-en="Design, front end, backend, migration">Design, front, backend, migration</dd></div>
-        <div><dt data-en="Tools">Outils</dt><dd>Node, Fastify, PostgreSQL, Docker, Caddy</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd class="chips"><span class="chip">Node</span><span class="chip">Fastify</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span><span class="chip">Caddy</span></dd></div>
       </dl>
-      <img class="flower" src="img/flora/anemone-s.webp" alt="">
       <a class="next" href="#et-aussi" data-en="Next page: more projects">Page suivante : autres projets</a>
     </div>
     <div class="page page-specimen">
-      <figure class="mount photo"><img src="img/eshop.webp" alt="Accueil de la boutique refaite" width="1600" height="728"><i class="pc tl"></i><i class="pc tr"></i><i class="pc bl"></i><i class="pc br"></i></figure>
-      <img class="bug bug-green" src="img/fauna/papilio-green.webp" alt="" width="1000" height="419">
+      <figure class="mount photo"><img src="img/eshop.webp" alt="Accueil de la boutique refaite" width="1600" height="728"></figure>
       <p class="specimen-cap" data-en="The new home page.">La nouvelle page d'accueil.</p>
     </div>
   </section>
@@ -208,8 +209,8 @@
   <!-- MORE -->
   <section class="spread" id="et-aussi" data-ch="more" aria-labelledby="more-h">
     <div class="page page-specimen duo">
-      <figure class="mount photo"><img src="img/origo.webp" alt="Origo : quelles stories et pubs ont amené chaque vente" width="1360" height="900"><i class="pc tl"></i><i class="pc tr"></i><i class="pc bl"></i><i class="pc br"></i></figure>
-      <figure class="mount photo"><img src="img/pagadu.webp" alt="Pagadu : une facture relancée jusqu'au règlement" width="1800" height="1125"><i class="pc tl"></i><i class="pc tr"></i><i class="pc bl"></i><i class="pc br"></i></figure>
+      <figure class="mount photo"><img src="img/origo.webp" alt="Origo : quelles stories et pubs ont amené chaque vente" width="1360" height="900"></figure>
+      <figure class="mount photo"><img src="img/pagadu.webp" alt="Pagadu : une facture relancée jusqu'au règlement" width="1800" height="1125"></figure>
     </div>
     <div class="page page-text">
       <h2 id="more-h" class="title" data-en="More projects">Et aussi</h2>
@@ -220,7 +221,7 @@
         <li><b>Atelier</b><span data-en="A homemade motion design editor, and the ads made with it.">Un éditeur de motion design maison, et les pubs faites avec.</span></li>
         <li><b data-en="Fashion boutique">Boutique de mode</b><span data-en="A site, stock and till for a two-shop fashion brand.">Site, stock et caisse pour une marque de mode à deux boutiques.</span></li>
       </ul>
-      <img class="flower" src="img/flora/lily-s.webp" alt="">
+      <img class="flower" src="img/flora/iris-orange-s.webp" alt="">
       <a class="next" href="#motion" data-en="Next page: motion design">Page suivante : motion design</a>
     </div>
   </section>
@@ -231,13 +232,13 @@
       <p class="lead" data-en="I also make motion design: animated ads, 3D objects, short product videos.">Je fais aussi du motion design : pubs animées, objets en 3D, courtes vidéos de produit.</p>
       <p class="body" data-en="The ads for My Coach App are written as code with Remotion, with synthetic voices and a phone modelled in Blender, all edited in a homemade editor, the Atelier. This jar is one of those objects: modelled, lit and rendered in Blender for this page.">Les pubs de My Coach App sont écrites en code avec Remotion, avec des voix de synthèse et un téléphone modélisé dans Blender, le tout monté dans un éditeur maison, l'Atelier. Ce bocal est un de ces objets : modélisé, éclairé et rendu dans Blender pour cette page.</p>
       <dl class="label">
-        <div><dt data-en="Tools">Outils</dt><dd>Remotion, Blender, ElevenLabs</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd class="chips"><span class="chip">Remotion</span><span class="chip">Blender</span><span class="chip">ElevenLabs</span></dd></div>
       </dl>
       <a class="next" href="#parcours" data-en="Next page: background">Page suivante : parcours</a>
     </div>
     <div class="page page-specimen">
       <figure class="jar" tabindex="0" role="img" aria-label="Bocal en verre avec un papillon vert sur une brindille, rendu 3D. Faites-le tourner en le glissant ou avec les flèches." data-en-label="Glass jar with a green butterfly on a twig, 3D render. Drag it or use the arrow keys to turn it.">
-        <img class="jar-img" src="img/bocal/f01.webp" alt="" width="266" height="464" draggable="false">
+        <img class="jar-img" src="img/bocal/f01.webp" alt="" width="400" height="701" draggable="false">
       </figure>
       <p class="specimen-cap" data-en="Drag the jar to turn it.">Fais tourner le bocal.</p>
     </div>
@@ -246,7 +247,6 @@
   <!-- BACKGROUND -->
   <section class="spread" id="parcours" data-ch="cv" aria-labelledby="cv-h">
     <div class="page page-text">
-      <img class="trace" src="img/trace-fern.webp" alt="">
       <h2 id="cv-h" class="title" data-en="Background">Parcours</h2>
       <ol class="timeline">
         <li><span class="tl-when">2026</span><span class="tl-what"><b data-en="Independent">Indépendant</b><span data-en="My Coach App, sites and AI products">My Coach App, sites et produits IA</span></span></li>
@@ -267,7 +267,7 @@
         <div><dt>Motion design</dt><dd data-en="Remotion, Blender, synthetic voices">Remotion, Blender, voix de synthèse</dd></div>
         <div><dt data-en="Languages">Langues</dt><dd data-en="French, English (C1), Spanish (B2)">Français, anglais (C1), espagnol (B2)</dd></div>
       </dl>
-      <img class="flower flower-fern" src="img/flora/fuchsia-s.webp" alt="">
+      <img class="flower" src="img/flora/iris-s.webp" alt="">
       <a class="next" href="#contact" data-en="Last page: contact">Dernière page : contact</a>
     </div>
   </section>
@@ -275,12 +275,12 @@
   <!-- back cover -->
   <section class="spread back" id="contact" data-ch="contact" aria-labelledby="ct-h">
     <div class="page page-text">
-      <img class="trace" src="img/trace-fern.webp" alt="">
       <h2 id="ct-h" class="title" data-en="Write to me">Écris-moi</h2>
       <p class="lead" data-en="An app, a site or an AI agent in mind? Tell me about it.">Une app, un site ou un agent IA en tête ? Raconte-moi.</p>
       <a class="mail" href="mailto:roussauxclaudemarie@gmail.com?subject=Un%20projet">roussauxclaudemarie@gmail.com</a>
       <p class="contact-links"><a class="link" href="https://www.linkedin.com/in/Roussaux-Claude" target="_blank" rel="noopener">LinkedIn</a><a class="link" href="https://github.com/LarryJr64" target="_blank" rel="noopener">GitHub</a></p>
       <p class="where" data-en="Available for freelance work, from a few weeks to several months. Remote, on European business hours.">Disponible en freelance, de quelques semaines à plusieurs mois. En remote, sur les horaires européens.</p>
+      <p class="where" data-en="Client code is private: demos on request.">Le code des clients est privé : démo sur demande.</p>
     </div>
     <figure class="page page-plate">
       <img class="plate-big" src="img/flora/rose.webp" alt="Rosier de Chine, planche de Pierre-Joseph Redouté" width="793" height="1000">
@@ -290,7 +290,7 @@
 </main>
 
 <footer class="imprint">
-  <p data-en="© 2026 Claude-Marie Roussaux. Demo coaches are fictional. Plates, all public domain or CC0: P.-J. Redouté (roses, anemones, lilies), Curtis's Botanical Magazine and Edwards's Botanical Register (irises, fuchsia), F. M. Bailey (fern), E. Saunders, Hymenoptera Aculeata, 1896 (bees), J. Hoefnagel, Animalia Rationalia et Insecta (beetle), W. C. Hewitson and S. F. Denton (butterflies); paper textures from rawpixel (CC0); via Wikimedia Commons, Openverse and the National Gallery of Art. The jar is my own Blender render.">© 2026 Claude-Marie Roussaux. Les coachs de démonstration sont fictifs. Planches, toutes du domaine public ou CC0 : P.-J. Redouté (roses, anémones, lis), Curtis's Botanical Magazine et Edwards's Botanical Register (iris, fuchsia), F. M. Bailey (fougère), E. Saunders, Hymenoptera Aculeata, 1896 (abeilles), J. Hoefnagel, Animalia Rationalia et Insecta (scarabée), W. C. Hewitson et S. F. Denton (papillons) ; textures de papier rawpixel (CC0) ; via Wikimedia Commons, Openverse et la National Gallery of Art. Le bocal est mon propre rendu Blender.</p>
+  <p data-en="© 2026 Claude-Marie Roussaux. Demo coaches are fictional. Plates, all public domain or CC0: P.-J. Redouté (roses, anemones, lilies), Curtis's Botanical Magazine and Edwards's Botanical Register (irises, fuchsia), E. Saunders, Hymenoptera Aculeata, 1896 (bumblebee); via Wikimedia Commons, Openverse and the National Gallery of Art. The jar is my own Blender render.">© 2026 Claude-Marie Roussaux. Les coachs de démonstration sont fictifs. Planches, toutes du domaine public ou CC0 : P.-J. Redouté (roses, anémones, lis), Curtis's Botanical Magazine et Edwards's Botanical Register (iris, fuchsia), E. Saunders, Hymenoptera Aculeata, 1896 (bourdon) ; via Wikimedia Commons, Openverse et la National Gallery of Art. Le bocal est mon propre rendu Blender.</p>
   <a href="#top" data-en="Back to the cover">Retour à la couverture</a>
 </footer>
 

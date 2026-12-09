@@ -124,7 +124,7 @@ async function goTo(target) {
   if (busy || target === cur) return;
   busy = true;
   const steps = Math.abs(target - cur);
-  const ms = reduce.matches ? 1 : steps > 1 ? 420 : 900;
+  const ms = reduce.matches ? 1 : steps > 1 ? 420 : 700;
   while (cur !== target) await turn(cur, cur + Math.sign(target - cur), ms);
   busy = false;
   const h = spreads[cur].querySelector('h1, h2');
@@ -184,7 +184,7 @@ apps.querySelectorAll('.coach').forEach((btn) => {
       screen.src = `img/app-${FILES[btn.dataset.c]}.webp`;
       screen.alt = lang === 'en' ? `Home screen of ${btn.textContent}'s app` : `Écran d'accueil de l'app de ${btn.textContent}`;
       screen.classList.remove('swap');
-    }, 200);
+    }, 250);
   });
 });
 
