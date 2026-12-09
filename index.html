@@ -3,233 +3,267 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claude-Marie Roussaux · apps, sites et agents IA</title>
-<meta name="description" content="Claude-Marie Roussaux conçoit et livre des apps, des sites et des agents IA, de l'idée au produit en ligne.">
+<title>Claude-Marie Roussaux · apps, agents IA et sites</title>
+<meta name="description" content="Claude-Marie Roussaux conçoit et livre des apps, des agents IA et des sites. Portfolio présenté comme un herbier.">
 <meta property="og:title" content="Claude-Marie Roussaux">
-<meta property="og:description" content="Apps, sites et agents IA, de l'idée au produit en ligne.">
-<meta property="og:image" content="img/mca-seven.webp">
+<meta property="og:description" content="Apps, agents IA et sites, de l'idée au produit en ligne.">
+<meta property="og:image" content="img/app-summit.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 fill=%22%231f3326%22/%3E%3Ctext x=%2232%22 y=%2243%22 font-family=%22Arial,sans-serif%22 font-size=%2228%22 font-weight=%22800%22 fill=%22%23f4f4ef%22 text-anchor=%22middle%22%3ECM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;900&family=Red+Hat+Text:wght@400;500&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 fill=%22%23133621%22/%3E%3Ctext x=%2232%22 y=%2244%22 font-family=%22Arial Black,sans-serif%22 font-size=%2230%22 font-weight=%22900%22 fill=%22%23f4d96c%22 text-anchor=%22middle%22%3ECM%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="bar">
-  <a class="bar-link" href="#contact">Contact</a>
-  <button class="lang" type="button" aria-label="Switch to English" data-en-label="Passer en français"><span class="lang-on">FR</span> <span class="lang-off">EN</span></button>
-</header>
+<!-- thumb-index tabs, like the cut edge of a book -->
+<nav class="tabs" aria-label="Chapitres">
+  <a class="tab t-apps" href="#my-coach-app" data-ch="apps">Apps</a>
+  <a class="tab t-ai" href="#bluesquare" data-ch="ai" data-en="AI and data">IA et données</a>
+  <a class="tab t-web" href="#amb" data-ch="web" data-en="Websites">Sites</a>
+  <a class="tab t-more" href="#et-aussi" data-ch="more" data-en="More">Et aussi</a>
+  <a class="tab t-cv" href="#parcours" data-ch="cv" data-en="Background">Parcours</a>
+  <a class="tab t-contact" href="#contact" data-ch="contact">Contact</a>
+</nav>
+<button class="lang" type="button" aria-label="Switch to English"><span class="lang-on">FR</span><span class="lang-off">EN</span></button>
 
-<main id="top">
-<!-- pinned run: the name holds its corners while the hero and the work pass between -->
-<div class="run">
-  <div class="name-track"><div class="name">
-    <h1 class="name-a" id="h1" aria-label="Claude-Marie Roussaux, apps, sites et agents IA">Claude</h1>
-    <span class="name-b" aria-hidden="true">Marie</span>
-  </div></div>
+<main class="book">
 
-  <section class="hero" aria-labelledby="h1">
-    <div class="hero-panel">
-      <div class="hero-copy">
-        <p class="hero-lead reveal" data-en="I design and ship apps, websites and AI agents, in weeks rather than months.">Je conçois et je livre des apps, des sites et des agents IA, en quelques semaines.</p>
-        <div class="hero-actions reveal">
-          <a class="btn" href="#projets" data-en="See the work">Voir les projets</a>
-          <a class="link" href="#contact" data-en="Write to me">M'écrire</a>
-        </div>
+  <!-- cover -->
+  <section class="spread cover" id="top" data-ch="cover" aria-labelledby="h1">
+    <div class="page page-text">
+      <h1 id="h1" class="cover-name"><span class="nw">Claude-Marie</span> Roussaux</h1>
+      <p class="cover-lead" data-en="I design and ship apps, AI agents and websites, in weeks rather than months.">Je conçois et je livre des apps, des agents IA et des sites, en quelques semaines.</p>
+      <div class="cover-actions">
+        <a class="btn" href="#my-coach-app" data-en="Open the herbarium">Ouvrir l'herbier</a>
+        <a class="link" href="#contact" data-en="Write to me">M'écrire</a>
       </div>
-      <ul class="hero-side reveal">
-        <li><a href="#projets" data-en="Work">Projets</a></li>
-        <li><a href="#apps" data-en="Seven apps">Sept apps</a></li>
-        <li><a href="#parcours" data-en="Background">Parcours</a></li>
+      <ul class="contents" aria-label="Sommaire">
+        <li><a href="#my-coach-app"><span>My Coach App</span><span class="contents-k" data-en="App">App</span></a></li>
+        <li><a href="#bluesquare"><span>Bluesquare</span><span class="contents-k" data-en="AI agent">Agent IA</span></a></li>
+        <li><a href="#dixit"><span>Dixit</span><span class="contents-k">GraphRAG</span></a></li>
+        <li><a href="#amb"><span>AMB Académie</span><span class="contents-k" data-en="Website">Site</span></a></li>
+        <li><a href="#site-mca"><span data-en="My Coach App site">Site My Coach App</span><span class="contents-k" data-en="Website">Site</span></a></li>
+        <li><a href="#boutique"><span data-en="An online shop">Boutique en ligne</span><span class="contents-k" data-en="Website">Site</span></a></li>
       </ul>
     </div>
-    <figure class="hero-media">
-      <video class="drift" src="video/pub.mp4" poster="img/pub-poster.webp" autoplay muted loop playsinline width="540" height="960" aria-label="Extrait de la pub My Coach App que j'ai montée en motion design"></video>
+    <figure class="page page-plate">
+      <img class="plate-big" src="img/flora/anemone.webp" alt="Anémones, planche de Pierre-Joseph Redouté, 1827" width="785" height="1000">
+      <figcaption class="latin">Anemone coronaria, peinte par P.-J. Redouté en 1827</figcaption>
     </figure>
   </section>
 
-  <section id="projets" class="work" aria-label="Projets">
-    <article class="plate">
-      <img src="img/mca-seven.webp" alt="Sept écrans d'accueil de l'app My Coach App, un design différent par coach" width="2940" height="909" loading="lazy" style="--pos: 50% 18%">
-      <div class="plate-row">
-        <span class="plate-year">2026</span>
-        <h2 class="plate-title">My Coach App</h2>
-        <span class="plate-fact" data-en="iPhone and Android">iPhone et Android</span>
-        <p class="plate-desc" data-en="Coaching apps branded for each coach. One solid base, seven designs, two apps delivered.">Des apps de coaching à la marque de chaque coach. Une base solide, sept designs, deux apps livrées.</p>
+  <!-- APPS -->
+  <section class="spread" id="my-coach-app" data-ch="apps" aria-labelledby="mca-h">
+    <div class="page page-specimen apps" data-coach="nina">
+      <figure class="phone">
+        <img class="phone-screen" src="img/app-summit.webp" alt="Écran d'accueil de l'app de Nina Fit" width="540" height="1169">
+      </figure>
+      <div class="coaches" role="group" aria-label="Coachs de démonstration">
+        <button type="button" class="coach" data-c="nina" aria-pressed="true">Nina Fit</button>
+        <button type="button" class="coach" data-c="kenza" aria-pressed="false">Kenza Studio</button>
+        <button type="button" class="coach" data-c="jade" aria-pressed="false">Jade Yoga</button>
+        <button type="button" class="coach" data-c="sam" aria-pressed="false">Sam Club</button>
+        <button type="button" class="coach" data-c="iris" aria-pressed="false">Iris Wellness</button>
+        <button type="button" class="coach" data-c="maya" aria-pressed="false">Maya Pilates</button>
+        <button type="button" class="coach" data-c="theo" aria-pressed="false">Théo Run</button>
       </div>
-    </article>
-    <article class="plate">
-      <img src="img/origo.webp" alt="Écran Attribution d'Origo : quelles stories, pubs et posts ont amené chaque vente" width="1360" height="900" loading="lazy" style="--pos: 30% 20%">
-      <div class="plate-row">
-        <span class="plate-year">2026</span>
-        <h2 class="plate-title">Origo</h2>
-        <span class="plate-fact" data-en="470 tests">470 tests</span>
-        <p class="plate-desc" data-en="Links every Instagram story, ad and DM to the sales it brings in, paid or organic.">Relie chaque story, pub et message Instagram aux ventes qu'il amène, payant ou organique.</p>
-      </div>
-    </article>
-    <article class="plate">
-      <img src="img/pagadu.webp" alt="Page d'accueil de Pagadu avec le suivi d'une facture relancée jusqu'au règlement" width="1800" height="1125" loading="lazy" style="--pos: 70% 40%">
-      <div class="plate-row">
-        <span class="plate-year">2026</span>
-        <h2 class="plate-title">Pagadu</h2>
-        <span class="plate-fact" data-en="AI agents">Agents IA</span>
-        <p class="plate-desc" data-en="AI agents that chase unpaid invoices between companies, with the right tone, until they are paid.">Des agents IA qui relancent les factures impayées entre entreprises, avec le bon ton, jusqu'au règlement.</p>
-      </div>
-    </article>
-    <article class="plate">
-      <img src="img/amb.webp" alt="Page de vente AMB Académie, en ligne sur academieamb.com" width="1800" height="1125" loading="lazy" style="--pos: 50% 45%">
-      <div class="plate-row">
-        <span class="plate-year">2026</span>
-        <h2 class="plate-title"><a href="https://academieamb.com" target="_blank" rel="noopener">AMB Académie</a></h2>
-        <span class="plate-fact" data-en="Live">En ligne</span>
-        <p class="plate-desc" data-en="A sales page with video, testimonials and booking, unlocked once the video has really been watched.">Page de vente avec vidéo, témoignages et prise de rendez-vous, débloquée une fois la vidéo vraiment regardée.</p>
-      </div>
-    </article>
+      <p class="specimen-cap" data-en="Seven designs from the same base. Pick a coach.">Sept designs sur la même base. Choisis un coach.</p>
+    </div>
+    <div class="page page-text">
+      <h2 id="mca-h" class="title">My Coach App</h2>
+      <p class="lead" data-en="My main project: coaching apps that carry each coach's own name and look.">Mon projet principal : des apps de coaching au nom et à l'image de chaque coach.</p>
+      <p class="body" data-en="I designed and built almost all of it: the iPhone and Android app, the server, the coach's workspace, the store releases. Students follow guided sessions set by set, their nutrition and shopping list; the coach writes programmes in cycles and follows everyone. One shared base, seven complete designs: typefaces, colours and layouts change on every screen.">Je l'ai conçue et développée presque entièrement : l'app iPhone et Android, le serveur, l'espace du coach, la mise en ligne sur les stores. L'élève suit ses séances série par série, sa nutrition et sa liste de courses ; le coach écrit ses programmes en cycles et suit tout le monde. Une base commune, sept designs complets : polices, couleurs et mises en page changent sur tous les écrans.</p>
+      <dl class="label">
+        <div><dt data-en="Role">Rôle</dt><dd data-en="Design and development, with two partners on sales and marketing">Conception et développement, avec deux associés à la vente et au marketing</dd></div>
+        <div><dt data-en="Status">État</dt><dd data-en="Two apps delivered to real coaches, on the stores in January 2027">Deux apps livrées à de vrais coachs, sur les stores en janvier 2027</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd>Expo, React Native, Python, PostgreSQL, GitHub Actions</dd></div>
+      </dl>
+      <img class="flower" src="img/flora/rose.webp" alt="" width="793" height="1000" loading="lazy">
+      <a class="next" href="#bluesquare" data-en="Next page: Bluesquare">Page suivante : Bluesquare</a>
+    </div>
   </section>
-</div>
 
-<!-- the live thing: one base, seven coaches -->
-<section id="apps" class="apps" aria-labelledby="apps-h" data-coach="nina">
-  <div class="apps-copy">
-    <h2 id="apps-h" class="head reveal" data-en="Seven coaches, seven apps">Sept coachs, sept apps</h2>
-    <p class="apps-lead reveal" data-en="Same base underneath, a different app on top: typeface, colours and layout change on every screen. Pick a coach.">Même base dessous, une app différente dessus : police, couleurs et mise en page changent sur tous les écrans. Choisis un coach.</p>
-    <div class="coaches reveal" role="group" aria-label="Coachs de démonstration">
-      <button type="button" class="coach" data-c="nina" aria-pressed="true">Nina Fit</button>
-      <button type="button" class="coach" data-c="kenza" aria-pressed="false">Kenza Studio</button>
-      <button type="button" class="coach" data-c="jade" aria-pressed="false">Jade Yoga</button>
-      <button type="button" class="coach" data-c="sam" aria-pressed="false">Sam Club</button>
-      <button type="button" class="coach" data-c="iris" aria-pressed="false">Iris Wellness</button>
-      <button type="button" class="coach" data-c="maya" aria-pressed="false">Maya Pilates</button>
-      <button type="button" class="coach" data-c="theo" aria-pressed="false">Théo Run</button>
+  <!-- AI & DATA -->
+  <section class="spread flip" id="bluesquare" data-ch="ai" aria-labelledby="bs-h">
+    <div class="page page-text">
+      <h2 id="bs-h" class="title">Bluesquare</h2>
+      <p class="lead" data-en="An AI agent used by over 300 people in 50 countries, and everything that watches over it.">Un agent IA utilisé par plus de 300 personnes dans 50 pays, et tout ce qui veille sur lui.</p>
+      <p class="body" data-en="The agent reads Excel and PDF files and produces the tables countries use to prepare their health funding requests. I evolved its graph, its tool calling and its models in production, and built its whole analytics stack from scratch: usage dashboards, a feedback console, per-country analyses reconciled across sources. Alongside: a text-to-SQL agent prototype and the data pipelines behind national health campaigns.">L'agent lit des fichiers Excel et PDF et produit les tableaux qui servent aux pays à préparer leurs demandes de financement en santé. J'ai fait évoluer son graphe, ses appels d'outils et ses modèles en production, et construit de zéro tout son suivi : tableaux de bord d'usage, console de retours, analyses par pays réconciliées entre plusieurs sources. À côté : un prototype d'agent text-to-SQL et les pipelines de données des campagnes nationales de santé.</p>
+      <dl class="label">
+        <div><dt data-en="Role">Rôle</dt><dd data-en="Data and AI engineer, freelance, 2025–2026">Data et AI engineer, freelance, 2025–2026</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd>LangChain, AWS, LangSmith, PostHog, Python, PostgreSQL, OpenHexa, GCP</dd></div>
+      </dl>
+      <img class="flower" src="img/flora/fuchsia.webp" alt="" width="596" height="994" loading="lazy">
+      <a class="next" href="#dixit" data-en="Next page: Dixit">Page suivante : Dixit</a>
     </div>
-    <ul class="apps-list reveal">
-      <li data-en="Guided sessions, set by set, with the coach's own videos">Séances guidées série par série, avec les vidéos du coach</li>
-      <li data-en="Nutrition, recipes and a shopping list worked out for the week">Nutrition, recettes et liste de courses chiffrée pour la semaine</li>
-      <li data-en="Programmes in cycles, progress and follow-up for the coach">Programmes en cycles, progrès et suivi côté coach</li>
-      <li data-en="Published on the App Store and Google Play under the coach's name">Publiée sur l'App Store et Google Play, au nom du coach</li>
-    </ul>
-  </div>
-  <figure class="phone reveal" aria-live="polite">
-    <img class="phone-screen" src="img/app-summit.webp" alt="Écran d'accueil de l'app de Nina Fit" width="540" height="1169">
-    <figcaption class="phone-cap" data-en="Demo coaches, real app screens.">Coachs de démonstration, vrais écrans de l'app.</figcaption>
-  </figure>
-  <img class="apps-home" src="img/app-home.webp" alt="Accueil élève : la séance du jour, Haut du corps, 4 exercices en 50 minutes" width="900" height="862" loading="lazy">
-</section>
-
-<!-- background: title pinned on the left, the experience passes on the right -->
-<section id="parcours" class="path" aria-labelledby="path-h">
-  <div class="path-pin">
-    <h2 id="path-h" class="path-title" data-en="Background">Le parcours</h2>
-    <p class="path-note reveal" data-en="Yes, my name is Claude. And yes, I build with it: AI is my tool every day, and I check everything it writes.">Oui, je m'appelle Claude. Et oui, je construis avec : l'IA est mon outil de tous les jours, et je vérifie tout ce qu'elle écrit.</p>
-  </div>
-  <ol class="path-list">
-    <li class="step reveal">
-      <div class="step-fig fig-pipe" data-ui aria-hidden="true">
-        <span class="node n-src">LangSmith</span><span class="node n-src">PostHog</span>
-        <span class="node n-mid">Réconciliation</span>
-        <span class="node n-out">Tableaux de bord</span><span class="node n-out">Console de retours</span><span class="node n-out">Analyses par pays</span>
-      </div>
-      <h3 class="step-name">Bluesquare</h3>
-      <p class="step-role" data-en="Data and AI engineer, freelance · 2025–2026">Data et AI engineer, freelance · 2025–2026</p>
-      <p class="step-text" data-en="An AI agent used by over 300 people in 50 countries to prepare health funding requests. I evolved the agent and built all of its tracking from scratch: dashboards, a feedback console, per-country analytics.">Un agent IA utilisé par plus de 300 personnes dans 50 pays pour préparer des demandes de financement en santé. J'ai fait évoluer l'agent et construit tout son suivi : tableaux de bord, console de retours, analyses par pays.</p>
-    </li>
-    <li class="step reveal">
-      <svg class="step-fig" viewBox="0 0 480 300" role="img" aria-label="Graphe de connaissances : élus, textes, partis et amendements reliés">
-        <g class="edges">
-          <path d="M120 90 L250 150 L390 80 M250 150 L180 240 M250 150 L360 230 M120 90 L180 240 M390 80 L360 230"/>
-        </g>
-        <circle cx="250" cy="150" r="34" class="g-hub"/><text x="250" y="155">Texte</text>
-        <circle cx="120" cy="90" r="26"/><text x="120" y="95">Élu</text>
-        <circle cx="390" cy="80" r="26"/><text x="390" y="85">Parti</text>
-        <circle cx="180" cy="240" r="26"/><text x="180" y="245">Vote</text>
-        <circle cx="360" cy="230" r="30"/><text x="360" y="235">Amendement</text>
-      </svg>
-      <h3 class="step-name">Dixit · Bruxelles</h3>
-      <p class="step-role" data-en="Data engineer, VIE · 2024–2025">Data engineer, VIE · 2024–2025</p>
-      <p class="step-text" data-en="Sole engineer on the project: a RAG, then a GraphRAG on Neo4j, shipped to production. You ask a question in plain words, it answers from European texts and the people behind them.">Seul ingénieur sur le projet : un RAG, puis un GraphRAG sur Neo4j, mis en production. On pose une question en français, il répond à partir des textes européens et des acteurs qui les portent.</p>
-    </li>
-    <li class="step reveal">
-      <svg class="step-fig" viewBox="0 0 480 300" role="img" aria-label="Courbe de demande passée et prévision">
-        <path class="c-hist" d="M20 220 C60 180 90 230 130 190 S200 140 240 170 S300 120 330 130"/>
-        <path class="c-fore" d="M330 130 C360 110 400 150 460 100"/>
-        <rect x="330" y="40" width="130" height="230" class="c-zone"/>
-      </svg>
-      <h3 class="step-name">Alcatel-Lucent Enterprise</h3>
-      <p class="step-role" data-en="Data scientist, internship · 2023">Data scientist, stage · 2023</p>
-      <p class="step-text" data-en="Demand forecasting models for logistics and the Power BI dashboards that go with them, still in use after I left.">Modèles de prévision de la demande pour la logistique et tableaux de bord Power BI, toujours utilisés après mon départ.</p>
-    </li>
-    <li class="step reveal">
-      <img class="step-fig" src="img/motion-planche.webp" alt="Planche de la pub My Coach App : écrans de l'app animés autour du téléphone" width="1600" height="711" loading="lazy">
-      <h3 class="step-name" data-en="Since September">Depuis septembre</h3>
-      <p class="step-role" data-en="Independent · 2026">Indépendant · 2026</p>
-      <p class="step-text" data-en="Products of my own and for clients, plus what goes around them: motion design, an AI video editor, a homemade animation editor. Master's in data science, Strasbourg, dissertation 17/20.">Des produits à moi et pour des clients, et ce qui va autour : motion design, un monteur vidéo IA, un éditeur d'animation maison. Master data science à Strasbourg, mémoire 17/20.</p>
-    </li>
-  </ol>
-</section>
-
-<!-- index of everything, one type size, filterable -->
-<section id="tout" class="index" aria-labelledby="index-h">
-  <div class="index-top">
-    <h2 id="index-h" class="head reveal" data-en="Everything I have built">Tout ce que j'ai construit</h2>
-    <div class="filters reveal" role="group" aria-label="Filtrer les projets">
-      <button type="button" class="filter" data-f="all" aria-pressed="true" data-en="All">Tout</button>
-      <button type="button" class="filter" data-f="app" aria-pressed="false">Apps</button>
-      <button type="button" class="filter" data-f="web" aria-pressed="false" data-en="Websites">Sites</button>
-      <button type="button" class="filter" data-f="ai" aria-pressed="false" data-en="AI and data">IA et données</button>
-      <button type="button" class="filter" data-f="video" aria-pressed="false" data-en="Video">Vidéo</button>
+    <div class="page page-specimen">
+      <figure class="frag" data-ui aria-label="Schéma : les données de l'agent réunies puis restituées en tableaux de bord, console de retours et analyses par pays">
+        <div class="frag-col">
+          <span class="chip">LangSmith</span>
+          <span class="chip">PostHog</span>
+          <span class="chip" data-en="Feedback sheet">Feuille de retours</span>
+        </div>
+        <div class="frag-core"><strong data-en="Reconciliation">Réconciliation</strong><span data-en="conversations matched across sources, checked, per country">conversations rapprochées entre sources, vérifiées, par pays</span></div>
+        <div class="frag-col">
+          <span class="chip chip-out" data-en="Usage dashboards">Tableaux de bord d'usage</span>
+          <span class="chip chip-out" data-en="Feedback console">Console de retours</span>
+          <span class="chip chip-out" data-en="Per-country analytics">Analyses par pays</span>
+        </div>
+        <p class="frag-foot"><b>300+</b> <span data-en="users in">utilisateurs dans</span> <b>50</b> <span data-en="countries">pays</span></p>
+      </figure>
+      <p class="specimen-cap" data-en="The tracking stack I built around the agent.">La chaîne de suivi construite autour de l'agent.</p>
     </div>
-  </div>
-  <table class="rows">
-    <caption class="sr-only">Liste des projets</caption>
-    <thead class="sr-only"><tr><th>Projet</th><th>Ce que c'est</th><th>Outils</th><th>Année</th></tr></thead>
-    <tbody>
-      <tr data-k="app"><td>My Coach App</td><td data-en="iPhone and Android app">App iPhone et Android</td><td>Expo, Python, Postgres</td><td>2026</td></tr>
-      <tr data-k="app ai"><td>Origo</td><td data-en="Social-to-sales SaaS">SaaS réseaux → ventes</td><td>FastAPI, Next.js, Meta</td><td>2026</td></tr>
-      <tr data-k="ai"><td>Pagadu</td><td data-en="Debt-chasing AI agents">Agents IA de relance</td><td>Python, LLM, Pennylane</td><td>2026</td></tr>
-      <tr data-k="web"><td>Coach Cycle</td><td data-en="Agency site and cockpit">Site d'agence et cockpit</td><td>HTML, JavaScript</td><td>2026</td></tr>
-      <tr data-k="web"><td>AMB Académie</td><td data-en="Sales page with video">Page de vente vidéo</td><td>HTML, Calendly</td><td>2026</td></tr>
-      <tr data-k="web app"><td data-en="E-commerce shop">Boutique e-commerce</td><td data-en="Off Shopify, 11,000 customers">Sortie de Shopify, 11 000 clients</td><td>Node, Postgres</td><td>2026</td></tr>
-      <tr data-k="web app"><td data-en="Fashion boutique">Boutique de mode</td><td data-en="Site, stock and till">Site, stock et caisse</td><td>HTML, JavaScript</td><td>2026</td></tr>
-      <tr data-k="video ai"><td>Monteur</td><td data-en="AI video editor">Montage vidéo par IA</td><td>Python, ffmpeg, Whisper</td><td>2026</td></tr>
-      <tr data-k="video app"><td>Atelier</td><td data-en="Motion design editor">Éditeur de motion design</td><td>Remotion, Electron</td><td>2026</td></tr>
-      <tr data-k="video"><td data-en="My Coach App ads">Pubs My Coach App</td><td>Motion design</td><td>Remotion, Blender</td><td>2026</td></tr>
-      <tr data-k="ai"><td data-en="Tracking an AI agent">Suivi d'un agent IA</td><td data-en="300+ users, 50 countries">300+ utilisateurs, 50 pays</td><td>LangSmith, PostHog</td><td>2026</td></tr>
-      <tr data-k="ai"><td>Text-to-SQL</td><td data-en="Plain words to SQL">Questions en français vers SQL</td><td>Python, LLM</td><td>2026</td></tr>
-      <tr data-k="ai"><td data-en="Health data pipelines">Pipelines santé</td><td data-en="Reports and maps per country">Rapports et cartes par pays</td><td>OpenHexa, GCP</td><td>2025</td></tr>
-      <tr data-k="ai"><td>GraphRAG</td><td data-en="AI in production">IA en production</td><td>Neo4j, pgvector</td><td>2025</td></tr>
-      <tr data-k="ai"><td data-en="Demand forecasting">Prévision de la demande</td><td>Data science</td><td>XGBoost, Power BI</td><td>2023</td></tr>
-    </tbody>
-  </table>
-</section>
+  </section>
 
-<section id="contact" class="contact" aria-labelledby="contact-h">
-  <h2 id="contact-h" class="contact-lead reveal" data-en="An app, a site or an AI agent in mind? Tell me about it.">Une app, un site ou un agent IA en tête ? Raconte-moi.</h2>
-  <a class="mail" href="mailto:roussauxclaudemarie@gmail.com?subject=Un%20projet"><span>roussauxclaudemarie@</span><span>gmail.com</span></a>
-  <p class="contact-where" data-en="Remote, on European business hours · French, English, Spanish">En remote, sur les horaires européens · français, anglais, espagnol</p>
-  <p class="contact-social"><a href="https://www.linkedin.com/in/Roussaux-Claude" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/LarryJr64" target="_blank" rel="noopener">GitHub</a></p>
-</section>
+  <section class="spread" id="dixit" data-ch="ai" aria-labelledby="dx-h">
+    <div class="page page-specimen">
+      <svg class="graph" viewBox="0 0 520 420" role="img" aria-label="Graphe de connaissances : élus, partis, textes, amendements et votes reliés">
+        <g class="edges"><path d="M260 210 L120 110 M260 210 L410 100 M260 210 L130 330 M260 210 L400 320 M120 110 L410 100 M130 330 L400 320 M120 110 L130 330 M410 100 L470 220 M400 320 L470 220"/></g>
+        <circle class="hub" cx="260" cy="210" r="52"/><text class="hub-t" x="260" y="216">Texte</text>
+        <circle cx="120" cy="110" r="38"/><text x="120" y="116">Élu</text>
+        <circle cx="410" cy="100" r="38"/><text x="410" y="106">Parti</text>
+        <circle cx="130" cy="330" r="38"/><text x="130" y="336">Vote</text>
+        <circle cx="400" cy="320" r="46"/><text x="400" y="326">Amendement</text>
+        <circle cx="470" cy="220" r="30"/><text x="470" y="226">Lobby</text>
+      </svg>
+      <p class="specimen-cap" data-en="People, texts and votes as one graph the AI can query.">Élus, textes et votes réunis dans un graphe que l'IA interroge.</p>
+    </div>
+    <div class="page page-text">
+      <h2 id="dx-h" class="title">Dixit</h2>
+      <p class="lead" data-en="Sole engineer on a RAG, then a GraphRAG, shipped to production.">Seul ingénieur sur un RAG puis un GraphRAG, mis en production.</p>
+      <p class="body" data-en="In Brussels I collected the data of the European institutions, in every format (JSON, XML, audio, video, text), and brought generative AI into the product: summaries, extraction from legislative texts, lobbying detection. Then a RAG on pgvector, moved to a Neo4j graph where an LLM turns plain questions into graph queries. The company went from no AI at all to an AI-driven product.">À Bruxelles, j'ai collecté les données des institutions européennes dans tous les formats (JSON, XML, audio, vidéo, texte) et intégré l'IA générative au produit : résumés, extraction dans les textes législatifs, détection de lobbying. Puis un RAG sur pgvector, migré vers un graphe Neo4j où un LLM traduit les questions en requêtes. L'entreprise est passée de zéro IA à un produit piloté par l'IA.</p>
+      <dl class="label">
+        <div><dt data-en="Role">Rôle</dt><dd data-en="Data engineer, VIE contract, 2024–2025">Data engineer, contrat VIE, 2024–2025</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd>Python, Neo4j, pgvector, PostgreSQL, Django Ninja, Docker, GCP</dd></div>
+      </dl>
+      <img class="flower" src="img/flora/iris.webp" alt="" width="618" height="1000" loading="lazy">
+      <a class="next" href="#amb" data-en="Next page: AMB Académie">Page suivante : AMB Académie</a>
+    </div>
+  </section>
+
+  <!-- WEBSITES -->
+  <section class="spread flip" id="amb" data-ch="web" aria-labelledby="amb-h">
+    <div class="page page-text">
+      <h2 id="amb-h" class="title">AMB Académie</h2>
+      <p class="lead" data-en="A sales page for an online training school, live on academieamb.com.">La page de vente d'une formation en ligne, en ligne sur academieamb.com.</p>
+      <p class="body" data-en="A video sales letter, five filmed testimonials, then booking a call, unlocked only once the video has really been watched: no skipping, no fast-forward. The visitor arrives at the call already convinced.">Une vidéo de présentation, cinq témoignages filmés, puis la prise de rendez-vous, débloquée seulement une fois la vidéo vraiment regardée : pas de saut, pas d'accéléré. Le visiteur arrive à l'appel déjà convaincu.</p>
+      <dl class="label">
+        <div><dt data-en="Role">Rôle</dt><dd data-en="Design, development, going live">Design, développement, mise en ligne</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd>HTML, CSS, JavaScript, Calendly, Meta Pixel</dd></div>
+      </dl>
+      <a class="link" href="https://academieamb.com" target="_blank" rel="noopener" data-en="Visit the site">Voir le site</a>
+      <img class="flower" src="img/flora/lily.webp" alt="" width="648" height="1000" loading="lazy">
+      <a class="next" href="#site-mca" data-en="Next page: My Coach App site">Page suivante : site My Coach App</a>
+    </div>
+    <div class="page page-specimen">
+      <figure class="mount"><img src="img/amb.webp" alt="Page d'accueil d'AMB Académie" width="1800" height="1125" loading="lazy"></figure>
+      <p class="specimen-cap" data-en="Home of the sales page.">L'accueil de la page de vente.</p>
+    </div>
+  </section>
+
+  <section class="spread" id="site-mca" data-ch="web" aria-labelledby="smca-h">
+    <div class="page page-specimen">
+      <figure class="mount"><img src="img/coachcycle.webp" alt="Site de l'agence : votre app à votre nom" width="1440" height="900" loading="lazy"></figure>
+      <p class="specimen-cap" data-en="The agency site, first version.">Le site de l'agence, première version.</p>
+    </div>
+    <div class="page page-text">
+      <h2 id="smca-h" class="title" data-en="My Coach App site">Le site My Coach App</h2>
+      <p class="lead" data-en="The site where a coach builds their app during the first call.">Le site où le coach compose son app pendant le premier appel.</p>
+      <p class="body" data-en="The coach picks a style, colours, a typeface and the blocks they want; the phone on screen changes as they go. Behind it, a cockpit for the team: appointments, pipeline, requests and costs in one place.">Le coach choisit un style, ses couleurs, sa police et les briques qu'il veut ; le téléphone à l'écran change au fur et à mesure. Derrière, un cockpit pour l'équipe : rendez-vous, prospects, demandes et coûts au même endroit.</p>
+      <dl class="label">
+        <div><dt data-en="Role">Rôle</dt><dd data-en="Design and development of the site and the cockpit">Design et développement du site et du cockpit</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd>HTML, CSS, JavaScript</dd></div>
+      </dl>
+      <img class="flower" src="img/flora/iris-orange.webp" alt="" width="609" height="1000" loading="lazy">
+      <a class="next" href="#boutique" data-en="Next page: an online shop">Page suivante : une boutique en ligne</a>
+    </div>
+  </section>
+
+  <section class="spread flip" id="boutique" data-ch="web" aria-labelledby="shop-h">
+    <div class="page page-text">
+      <h2 id="shop-h" class="title" data-en="An online shop, rebuilt">Une boutique refaite</h2>
+      <p class="lead" data-en="A faithful redesign of a medical aesthetics shop, off Shopify and onto its own platform.">La refonte fidèle d'une boutique de matériel esthétique, sortie de Shopify vers sa propre plateforme.</p>
+      <p class="body" data-en="Same name, same prices, a cleaner shop: one-page checkout, a mini cart, cross-selling. Underneath, a backend of my own with the full admin (orders, invoices, suppliers, customers). 11,000 customers moved over, and 1,790 automated checks run before every release.">Même nom, mêmes prix, une boutique plus nette : paiement en une page, mini-panier, ventes croisées. Dessous, un backend à moi avec toute l'administration (commandes, factures, fournisseurs, clients). 11 000 clients repris, et 1 790 contrôles automatiques avant chaque mise en ligne.</p>
+      <dl class="label">
+        <div><dt data-en="Role">Rôle</dt><dd data-en="Design, front end, backend, migration">Design, front, backend, migration</dd></div>
+        <div><dt data-en="Tools">Outils</dt><dd>Node, Fastify, PostgreSQL, Docker, Caddy</dd></div>
+      </dl>
+      <img class="flower" src="img/flora/anemone.webp" alt="" width="785" height="1000" loading="lazy">
+      <a class="next" href="#et-aussi" data-en="Next page: more projects">Page suivante : autres projets</a>
+    </div>
+    <div class="page page-specimen">
+      <figure class="mount"><img src="img/eshop.webp" alt="Accueil de la boutique refaite" width="1600" height="728" loading="lazy"></figure>
+      <p class="specimen-cap" data-en="The new home page.">La nouvelle page d'accueil.</p>
+    </div>
+  </section>
+
+  <!-- MORE -->
+  <section class="spread" id="et-aussi" data-ch="more" aria-labelledby="more-h">
+    <div class="page page-specimen duo">
+      <figure class="mount"><img src="img/origo.webp" alt="Origo : quelles stories et pubs ont amené chaque vente" width="1360" height="900" loading="lazy"></figure>
+      <figure class="mount"><img src="img/pagadu.webp" alt="Pagadu : une facture relancée jusqu'au règlement" width="1800" height="1125" loading="lazy"></figure>
+    </div>
+    <div class="page page-text">
+      <h2 id="more-h" class="title" data-en="More projects">Et aussi</h2>
+      <ul class="more">
+        <li><b>Origo</b><span data-en="Links each Instagram story, ad and DM to the sales it brings in. 470 tests.">Relie chaque story, pub et message Instagram aux ventes qu'il amène. 470 tests.</span></li>
+        <li><b>Pagadu</b><span data-en="AI agents that chase unpaid invoices between companies, until they are paid.">Des agents IA qui relancent les factures impayées entre entreprises, jusqu'au règlement.</span></li>
+        <li><b>Monteur</b><span data-en="Edits raw footage in a creator's own style, fully local, with an editable timeline.">Monte des rushs dans le style d'un créateur, tout en local, avec une timeline modifiable.</span></li>
+        <li><b>Atelier</b><span data-en="A homemade motion design editor, and the ads made with it.">Un éditeur de motion design maison, et les pubs faites avec.</span></li>
+        <li><b data-en="Fashion boutique">Boutique de mode</b><span data-en="A site, stock and till for a two-shop fashion brand.">Site, stock et caisse pour une marque de mode à deux boutiques.</span></li>
+      </ul>
+      <img class="flower" src="img/flora/lily.webp" alt="" width="648" height="1000" loading="lazy">
+      <a class="next" href="#parcours" data-en="Next page: background">Page suivante : parcours</a>
+    </div>
+  </section>
+
+  <!-- BACKGROUND -->
+  <section class="spread flip" id="parcours" data-ch="cv" aria-labelledby="cv-h">
+    <div class="page page-text">
+      <h2 id="cv-h" class="title" data-en="Background">Parcours</h2>
+      <ol class="timeline">
+        <li><span class="tl-when">2026</span><span class="tl-what"><b data-en="Independent">Indépendant</b><span data-en="My Coach App, sites and AI products">My Coach App, sites et produits IA</span></span></li>
+        <li><span class="tl-when">2025–26</span><span class="tl-what"><b>Bluesquare</b><span data-en="Data and AI engineer, freelance, remote">Data et AI engineer, freelance, à distance</span></span></li>
+        <li><span class="tl-when">2024–25</span><span class="tl-what"><b>Dixit</b><span data-en="Data engineer, VIE, Brussels">Data engineer, VIE, Bruxelles</span></span></li>
+        <li><span class="tl-when">2023</span><span class="tl-what"><b>Alcatel-Lucent Enterprise</b><span data-en="Data scientist, demand forecasting, still in use">Data scientist, prévision de la demande, toujours utilisée</span></span></li>
+        <li><span class="tl-when">2021–23</span><span class="tl-what"><b data-en="Master's in data science">Master data science</b><span data-en="University of Strasbourg, dissertation 17/20">Université de Strasbourg, mémoire 17/20</span></span></li>
+      </ol>
+      <p class="body" data-en="Yes, my name is Claude. And yes, I build with it: AI is my everyday tool, and I check everything it writes.">Oui, je m'appelle Claude. Et oui, je construis avec : l'IA est mon outil de tous les jours, et je vérifie tout ce qu'elle écrit.</p>
+    </div>
+    <div class="page page-text skills-page">
+      <h3 class="subtitle" data-en="Skills">Compétences</h3>
+      <dl class="skills">
+        <div><dt data-en="AI">IA</dt><dd data-en="LLM agents, RAG and GraphRAG, text-to-SQL, LangChain, LLM observability">Agents LLM, RAG et GraphRAG, text-to-SQL, LangChain, observabilité des LLM</dd></div>
+        <div><dt data-en="Data">Données</dt><dd data-en="Python, SQL, ETL pipelines, PostgreSQL, BigQuery, Neo4j, Power BI">Python, SQL, pipelines ETL, PostgreSQL, BigQuery, Neo4j, Power BI</dd></div>
+        <div><dt data-en="Apps and web">Apps et web</dt><dd>Expo, React Native, Next.js, FastAPI, Django, HTML, CSS</dd></div>
+        <div><dt>Cloud</dt><dd>GCP, AWS, Docker, Linux, GitHub Actions</dd></div>
+        <div><dt data-en="Languages">Langues</dt><dd data-en="French, English (C1), Spanish (B2)">Français, anglais (C1), espagnol (B2)</dd></div>
+      </dl>
+      <img class="flower flower-fern" src="img/flora/fuchsia.webp" alt="" width="596" height="994" loading="lazy">
+      <a class="next" href="#contact" data-en="Last page: contact">Dernière page : contact</a>
+    </div>
+  </section>
+
+  <!-- back cover -->
+  <section class="spread back" id="contact" data-ch="contact" aria-labelledby="ct-h">
+    <div class="page page-text">
+      <h2 id="ct-h" class="title" data-en="Write to me">Écris-moi</h2>
+      <p class="lead" data-en="An app, a site or an AI agent in mind? Tell me about it.">Une app, un site ou un agent IA en tête ? Raconte-moi.</p>
+      <a class="mail" href="mailto:roussauxclaudemarie@gmail.com?subject=Un%20projet">roussauxclaudemarie@gmail.com</a>
+      <p class="contact-links"><a class="link" href="https://www.linkedin.com/in/Roussaux-Claude" target="_blank" rel="noopener">LinkedIn</a><a class="link" href="https://github.com/LarryJr64" target="_blank" rel="noopener">GitHub</a></p>
+      <p class="where" data-en="Available for freelance work, from a few weeks to several months. Remote, on European business hours.">Disponible en freelance, de quelques semaines à plusieurs mois. En remote, sur les horaires européens.</p>
+    </div>
+    <figure class="page page-plate">
+      <img class="plate-big" src="img/flora/rose.webp" alt="Rosier de Chine, planche de Pierre-Joseph Redouté" width="793" height="1000" loading="lazy">
+      <figcaption class="latin">Rosa chinensis, peinte par P.-J. Redouté vers 1820</figcaption>
+    </figure>
+  </section>
 </main>
 
-<footer class="foot">
-  <p class="foot-name" aria-hidden="true">Claude-Marie Roussaux</p>
-  <div class="foot-row">
-    <ul class="foot-places">
-      <li><a href="mailto:roussauxclaudemarie@gmail.com" data-en="Email">E-mail</a></li>
-      <li><a href="https://www.linkedin.com/in/Roussaux-Claude" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="https://github.com/LarryJr64" target="_blank" rel="noopener">GitHub</a></li>
-    </ul>
-    <ul class="foot-links">
-      <li><a href="#projets" data-en="Work">Projets</a></li>
-      <li><a href="#apps" data-en="Seven apps">Sept apps</a></li>
-      <li><a href="#parcours" data-en="Background">Parcours</a></li>
-      <li><a href="#tout" data-en="Everything">Tout</a></li>
-    </ul>
-  </div>
-  <div class="foot-legal">
-    <p data-en="© 2026 Claude-Marie Roussaux. Demo coaches are fictional; photos in the app screens are free-licence stock.">© 2026 Claude-Marie Roussaux. Les coachs de démonstration sont fictifs ; les photos des écrans d'app viennent de banques libres de droits.</p>
-    <a href="#top" data-en="Back to top">Haut de page</a>
-  </div>
+<footer class="imprint">
+  <p data-en="© 2026 Claude-Marie Roussaux. Demo coaches are fictional. Botanical plates: P.-J. Redouté (Cleveland Museum of Art, CC0; Les Liliacées and Choix des plus belles fleurs, public domain), Curtis's Botanical Magazine and Edwards's Botanical Register (public domain), via Wikimedia Commons.">© 2026 Claude-Marie Roussaux. Les coachs de démonstration sont fictifs. Planches botaniques : P.-J. Redouté (Cleveland Museum of Art, CC0 ; Les Liliacées et Choix des plus belles fleurs, domaine public), Curtis's Botanical Magazine et Edwards's Botanical Register (domaine public), via Wikimedia Commons.</p>
+  <a href="#top" data-en="Back to the cover">Retour à la couverture</a>
 </footer>
 
 <script src="main.js" defer></script>

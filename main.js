@@ -1,54 +1,47 @@
 document.documentElement.classList.add('js');
 
-// entrances: each section's parts arrive one after another, once
-const io = new IntersectionObserver((entries) => {
-  for (const e of entries) {
-    if (!e.isIntersecting) continue;
-    e.target.classList.add('in');
-    io.unobserve(e.target);
-  }
-}, { rootMargin: '0px 0px -8% 0px' });
-document.querySelectorAll('section, footer').forEach((sec) => {
-  sec.querySelectorAll('.reveal').forEach((el, i) => {
-    el.style.setProperty('--d', `${i * 80}ms`);
-    io.observe(el);
-  });
+// thumb tabs follow the chapter on screen
+const spreads = [...document.querySelectorAll('.spread')];
+const tabs = [...document.querySelectorAll('.tab')];
+const mark = (ch) => tabs.forEach((t) => t.setAttribute('aria-current', String(t.dataset.ch === ch)));
+const seen = new IntersectionObserver((entries) => {
+  for (const e of entries) if (e.isIntersecting) mark(e.target.dataset.ch);
+}, { rootMargin: '-45% 0px -45% 0px' });
+spreads.forEach((s) => seen.observe(s));
+
+// arrow keys turn the pages
+const current = () => {
+  const mid = innerHeight / 2;
+  return spreads.findIndex((s) => { const r = s.getBoundingClientRect(); return r.top <= mid && r.bottom >= mid; });
+};
+addEventListener('keydown', (e) => {
+  if (e.target.closest('input, textarea') || e.altKey || e.ctrlKey || e.metaKey) return;
+  const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+  if (!step) return;
+  const i = current();
+  const next = spreads[Math.max(0, Math.min(spreads.length - 1, (i < 0 ? 0 : i) + step))];
+  next.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 });
 
 // seven coaches: same app, different design
+let lang = 'fr';
 const apps = document.querySelector('.apps');
 const screen = apps.querySelector('.phone-screen');
 const FILES = { nina: 'summit', kenza: 'carbon', jade: 'aura', sam: 'confetti', iris: 'galerie', maya: 'satin', theo: 'sprint' };
 Object.values(FILES).forEach((f) => { new Image().src = `img/app-${f}.webp`; });
 apps.querySelectorAll('.coach').forEach((btn) => {
   btn.addEventListener('click', () => {
-    const c = btn.dataset.c;
     apps.querySelectorAll('.coach').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-    apps.dataset.coach = c;
     screen.classList.add('swap');
     setTimeout(() => {
-      screen.src = `img/app-${FILES[c]}.webp`;
-      screen.alt = (lang === 'en' ? `Home screen of ${btn.textContent}'s app` : `Écran d'accueil de l'app de ${btn.textContent}`);
+      screen.src = `img/app-${FILES[btn.dataset.c]}.webp`;
+      screen.alt = lang === 'en' ? `Home screen of ${btn.textContent}'s app` : `Écran d'accueil de l'app de ${btn.textContent}`;
       screen.classList.remove('swap');
-    }, 220);
-  });
-});
-
-// index filter
-const rows = [...document.querySelectorAll('.rows tbody tr')];
-document.querySelectorAll('.filter').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    const f = btn.dataset.f;
-    document.querySelectorAll('.filter').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-    rows.forEach((r) => {
-      const show = f === 'all' || r.dataset.k.split(' ').includes(f);
-      r.hidden = !show;
-    });
+    }, 200);
   });
 });
 
 // FR / EN: French is in the markup, English in data-en
-let lang = 'fr';
 const texts = [...document.querySelectorAll('[data-en]')];
 texts.forEach((el) => { el.dataset.fr = el.textContent; });
 const langBtn = document.querySelector('.lang');
